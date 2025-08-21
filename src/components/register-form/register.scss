@@ -1,0 +1,49 @@
+.register-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.register-form__title{
+    color: white;
+}
+.register-form-content__input{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border: 3px solid orange;
+    border-radius: 5px;
+    box-shadow: 0px 2px 70px 0px rgb(240, 177, 61);
+}
+.email-form, .password-form, .username-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.email-form__title, .password-form__title, .register-form__title{
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+}
+.email-form__input, .password-form__inputm, .register-form__input{
+    width: 250px;
+    padding: 10px;
+    height: 10px;
+    outline: none;
+}
+.register-form-content__btn{
+    background-color: orange;
+    color: white;
+    font-size: 15px;
+    border: 3px solid white;
+    outline: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.register-form__bottom{
+    color: white;
+    cursor: pointer;
+}

@@ -1,0 +1,8 @@
+@import "../src/components/navbar/navbar.scss";
+@import "../src/components/navbar/mobile-menu/mobile-menu.scss";
+@import "../src/pages/pages.scss";
+@import "../src/components/menu-card/menu-card.scss";
+@import "../src/components/home-cards/home-cards.scss";
+@import "../src/components/menu-card-shop/menu-card-shop.scss";
+@import "../src/components/login-form/login-form.scss";
+@Import "../src/components/register-form/register.scss";

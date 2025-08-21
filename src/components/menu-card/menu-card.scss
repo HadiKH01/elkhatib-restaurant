@@ -1,0 +1,84 @@
+.menu-card{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 50px;
+    border: 5px solid white;
+    width: 350px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding-bottom: 20px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+.menu-card:hover{
+    transform: scale(1.06);
+    border: 5px solid orange;
+}
+.menu-card-content{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    overflow-wrap: break-word;
+}
+.image-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu-card-contnet__image{
+    width: 300px;
+    height: 110px;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+}
+.menu-card-contnet__title{
+    text-align: center;
+    color: orange;
+}
+.menu-card-contnet__title--price{
+    color: white;
+}
+.menu-card-contnet__description{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+.menu-card-content-btn--div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.menu-card-content-btn{
+    width: 150px;
+    height: 30px;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    background-color: orange;
+    border: 3px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.mobile-menu-card{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    margin-left: 50px;
+    border: 5px solid white;
+    width: 350px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding-bottom: 20px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+.mobile-menu-card:hover{
+    transform: scale(1.06);
+    border: 5px solid orange;
+}
